@@ -1,2 +1,2 @@
 # aw-releases
-Released apps for Allow Works 
+Released apps for Alloy Works 
